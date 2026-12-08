@@ -1,7 +1,5 @@
 package edu.ucab.app.model;
 
-package edu.ucab.app.model;
-
 public abstract class Entidad {
     private final String id;
 
